@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Symphony Gamer: descubra jogos de PC, PSP, PS2, Android, Nintendo, PS1 e Xbox em um só lugar.">
+    <meta name="theme-color" content="#09090f">
+
+    <title>Symphony Gamer | Seu universo de jogos</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <a class="logo" href="index.html" aria-label="Symphony Gamer - Página inicial">
+            SYMPHONY <span>GAMER</span>
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- APRESENTAÇÃO PRINCIPAL -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="hero-tag">SEU UNIVERSO DE GAMES</span>
+
+                <h1>DESCUBRA UM NOVO UNIVERSO DE JOGOS.</h1>
+
+                <p>
+                    Explore jogos de diferentes plataformas, conheça novos títulos
+                    e encontre informações sobre seus games favoritos.
+                </p>
+
+                <a class="main-button" href="#destaques">Explorar catálogo</a>
+            </div>
+            <img class="image-capa" src="imagens/Paisagem Synthwave de Videogame Retrô.png" alt="Imagem de capa do Symphony Gamer">
+        </section>
+
+
+        <!-- PLATAFORMAS: APENAS APRESENTAÇÃO VISUAL -->
+        <section class="platforms" id="plataformas">
+            <h2 class="section-title">Explore por <span>plataforma</span></h2>
+
+
+<div class="search-area">
+
+    <!-- Pesquisa por nome -->
+    <input
+        type="search"
+        id="game-search"
+        placeholder="Pesquisar jogo pelo nome..."
+    >
+
+    <!-- Filtro por ano -->
+    <select id="year-filter">
+        <option value="">Todos os anos</option>
+        <option value="2000">2000</option>
+        <option value="2001">2001</option>
+        <option value="2002">2002</option>
+        <option value="2003">2003</option>
+        <option value="2004">2004</option>
+        <option value="2005">2005</option>
+        <option value="2006">2006</option>
+        <option value="2007">2007</option>
+        <option value="2008">2008</option>
+        <option value="2009">2009</option>
+        <option value="2010">2010</option>
+    </select>
+
+    <!-- Filtro por gênero -->
+    <select id="genre-filter">
+        <option value="">Todos os gêneros</option>
+        <option value="Ação">Ação</option>
+        <option value="Aventura">Aventura</option>
+        <option value="Corrida">Corrida</option>
+        <option value="Esporte">Esporte</option>
+        <option value="RPG">RPG</option>
+        <option value="Outros">Outros</option>
+    </select>
+
+    <!-- Limpar filtros -->
+    <button type="button" id="clear-filters">
+        Limpar filtros
+    </button>
+
+    <p id="results-message"></p>
+
+</div>
+
+
+            <div class="platform-list">
+                <div class="platform-card">
+                    <span>PC</span>
+                </div>
+
+                <div class="platform-card">
+                    <span>PSP</span>
+                </div>
+
+                <div class="platform-card">
+                    <span>PS2</span>
+                </div>
+
+                <div class="platform-card">
+                    <span>Android</span>
+                </div>
+
+                <div class="platform-card">
+                    <span>Nintendo</span>
+                </div>
+
+                <div class="platform-card">
+                    <span>PS1</span>
+                </div>
+
+                <div class="platform-card">
+                    <span>Xbox</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- JOGOS EM DESTAQUE: SEM PESQUISA E SEM FILTROS -->
+        <section class="catalog" id="destaques">
+            <h2 class="section-title">Jogos em <span>destaque</span></h2>
+
+            <p class="section-intro">
+                Uma seleção de jogos para você conhecer.
+            </p>
+
+            <div class="game-grid">
+
+
+<!-- NEED FOR SPEED MOST WANTED -->
+<article class="game-card"
+    data-title="Need for Speed Most Wanted"
+    data-year="2005"
+    data-genre="Corrida">
+
+
+    <div class="game-info">
+        <h3>Need for Speed Most Wanted</h3>
+        <img class="game-image-edit" src="imagens/d67adf909d4b4135c586f37b791170a8.jpg" alt="Capa do jogo Need for Speed Most Wanted">
+        <a href="need-for-speed-most-wanted.html" class="small-link">
+            Ver detalhes
+        </a>
+    </div>
+</article>
+
+<!-- NEED FOR SPEED CARBON -->
+<article class="game-card"
+    data-title="Need for Speed Carbon"
+    data-year="2006"
+    data-genre="Corrida">
+    
+
+    <div class="game-info">
+        <h3>Need for Speed Carbon</h3>
+        <img class="game-image-edit" src="imagens/heZVDE.webp" alt="capa nfs carbon">
+        <a href="need-for-speed-carbon.html" class="small-link">
+            Ver detalhes
+        </a>
+    </div>
+
+</article>
+
+<!-- NEED FOR SPEED UNDERGROUND -->
+<article class="game-card"
+    data-title="Need for Speed Underground"
+    data-year="2003"
+    data-genre="Corrida">
+
+
+    <div class="game-info">
+        <h3>Need for Speed Underground</h3>
+        <img class="game-image-edit" src="imagens/OIP.webp" alt="capa nfs underground">
+        <a href="need-for-speed-underground.html" class="small-link">
+            Ver detalhes
+        </a>
+    </div>
+</article>
+
+<!-- NEED FOR SPEED UNDERGROUND 2 -->
+<article class="game-card"
+    data-title="Need for Speed Underground 2"
+    data-year="2004"
+    data-genre="Corrida">
+
+
+    <div class="game-info">
+        <h3>Need for Speed Underground 2</h3>
+        <img class="game-image-edit" src="imagens/NFSU2Nissan350ZRachel.webp" alt="capa nfs underground 2">
+        <a href="need-for-speed-underground-2.html" class="small-link">
+            Ver detalhes
+        </a>
+    </div>
+</article>
+
+<!-- PRO EVOLUTION SOCCER 6 -->
+<article class="game-card"
+    data-title="Pro Evolution Soccer 6"
+    data-year="2006"
+    data-genre="Esporte">
+
+
+    <div class="game-info">
+        <h3>Pro Evolution Soccer 6</h3>
+        <img class="game-image-edit" src="imagens/pro-evolution-soccer-6.png" alt="capa pro evolution soccer 6">
+        <a href="pro-evolution-soccer-6.html" class="small-link">
+            Ver detalhes
+        </a>
+    </div>
+</article>
+
+</selection>
+</div>
+
+
+        <!-- SOBRE O PROJETO -->
+        <section class="about" id="sobre">
+            <h2 class="section-title">Sobre o <span>Symphony Gamer</span></h2>
+
+            <p>
+                Um espaço dedicado a reunir e organizar jogos de diferentes
+                plataformas, com navegação simples e informações para quem ama games.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="index.html">Início</a>
+            <a href="jogos.html">Jogos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </div>
+
+        <p>© 2026 Symphony Gamer. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
